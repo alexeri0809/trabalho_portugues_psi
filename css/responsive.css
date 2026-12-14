@@ -1,0 +1,12 @@
+/* Ajustes para ecrãs pequenos. */
+@media (max-width:820px){
+  .hero-grid,.het,.pgrid,.bio-out{grid-template-columns:minmax(0,1fr)}
+  .hero-grid{gap:32px;padding-block:40px}
+  .yearbox{border-right:0;border-bottom:1px solid var(--line);padding:0 0 16px}
+  .plist{flex-direction:row;flex-wrap:wrap}
+  .pitem{flex:1 1 200px}
+  .tl li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .top-in{gap:8px}
+  .sec{padding-block:52px 28px}
+  .pdetail,.bio,.quiz{padding:18px}
+}

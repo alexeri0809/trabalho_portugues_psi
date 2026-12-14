@@ -1,0 +1,17 @@
+/* Reset, tipografia e blocos de página comuns. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:18px/1.65 var(--f-body);margin:0;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:30}
+h1,h2,h3,h4{font-family:var(--f-display);font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:var(--azul)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--tram);outline-offset:2px}
+.wrap{max-width:1100px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font:13px/1.2 var(--f-type);letter-spacing:.14em;text-transform:uppercase;color:var(--azul);margin-bottom:.8rem}
+.lead{font-size:1.18rem;max-width:62ch}
+.sec{padding-block:72px 40px}
+.sec h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:1rem}
+.sec>.wrap>.lead{color:var(--muted);margin-bottom:2rem}

@@ -1,0 +1,199 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Fernando Pessoa 2.0</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Special+Elite&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<pattern id="az" width="56" height="56" patternUnits="userSpaceOnUse">
+<g style="fill:none;stroke:var(--azul);stroke-width:1.6">
+<rect x="1" y="1" width="54" height="54"/>
+<circle cx="28" cy="28" r="5"/>
+<path d="M28 23 C35 15 35 8 28 3 C21 8 21 15 28 23Z"/>
+<path d="M28 23 C35 15 35 8 28 3 C21 8 21 15 28 23Z" transform="rotate(90 28 28)"/>
+<path d="M28 23 C35 15 35 8 28 3 C21 8 21 15 28 23Z" transform="rotate(180 28 28)"/>
+<path d="M28 23 C35 15 35 8 28 3 C21 8 21 15 28 23Z" transform="rotate(270 28 28)"/>
+<circle cx="0" cy="0" r="9"/><circle cx="56" cy="0" r="9"/><circle cx="0" cy="56" r="9"/><circle cx="56" cy="56" r="9"/>
+</g></pattern></defs></svg>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#inicio">Fernando Pessoa<b>2.0</b></a>
+    <nav aria-label="Secções">
+      <a href="#biografia">Biografia</a><a href="#heteronimos">Heterónimos</a><a href="#poemas">Poemas</a><a href="#linha-do-tempo">Linha de tempo</a><a href="#lisboa">Lisboa</a><a href="#quiz">Quiz</a><a href="#glossario">Glossário</a>
+    </nav>
+    <button class="mode" id="mode" type="button" aria-label="Alternar entre modo dia e modo noite">Modo noite</button>
+  </div>
+  <div class="rail" aria-hidden="true"><i class="tram"></i></div>
+</header>
+
+<main>
+<div class="wrap" id="erro" hidden></div>
+<section class="hero" id="inicio">
+  <svg class="hero-bg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#az)"/></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Lisboa, 13 de junho de 1888 · Lisboa, 30 de novembro de 1935</div>
+      <h1>Fernando <em>Pessoa</em></h1>
+      <div class="plate">2.0</div>
+      <p class="lead">Um poeta com vários heterónimos e uma cidade. Pessoa passou a vida a traduzir cartas comerciais e a escrever poemas e, à noite, escrevia como se fosse outra pessoa. Este site percorre a vida, as vozes e os poemas de um homem que criou muita coisa.</p>
+      <div class="cta"><a class="btn" href="#biografia">Começar pela vida</a><a class="btn alt" href="#heteronimos">Conhecer as vozes</a></div>
+    </div>
+    <div class="tiles" aria-label="Quatro vozes principais">
+      <a class="tile" data-c="pessoa" href="#heteronimos" data-het="pessoa"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#az)"/></svg><b>Fernando Pessoa</b><small>ortónimo</small></a>
+      <a class="tile" data-c="caeiro" href="#heteronimos" data-het="caeiro"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#az)"/></svg><b>Alberto Caeiro</b><small>o mestre</small></a>
+      <a class="tile" data-c="reis" href="#heteronimos" data-het="reis"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#az)"/></svg><b>Ricardo Reis</b><small>o clássico</small></a>
+      <a class="tile" data-c="campos" href="#heteronimos" data-het="campos"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#az)"/></svg><b>Álvaro de Campos</b><small>o moderno</small></a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap" style="margin-top:-1px">
+  <div class="nums">
+    <div><b>47</b><span>anos de vida</span></div>
+    <div><b>3</b><span>línguas de escrita: português, inglês e francês</span></div>
+    <div><b>+25 000</b><span>papéis no famoso baú</span></div>
+    <div><b>1</b><span>livro em português publicado em vida</span></div>
+  </div>
+  <div class="sec" style="padding-bottom:0">
+    <div class="eyebrow">Quem foi</div>
+    <div class="about">
+      <div><h3>O homem discreto</h3><p>Nasceu em Lisboa, cresceu em Durban, na África do Sul, e voltou sozinho aos dezassete anos. Nunca teve emprego de poeta. Trabalhou como correspondente comercial, escreveu para revistas, fundou uma tipografia e uma editora que não duraram.</p></div>
+      <div><h3>O poeta plural</h3><p>Em vez de escolher um estilo, criou autores com biografia, ideias e maneira de escrever próprias. A isto chamou-se heteronímia. Caeiro, Reis e Campos discordam entre si, e Pessoa deixou-os discordar.</p></div>
+      <div><h3>O poeta póstumo</h3><p>Em vida publicou pouco. A obra veio do baú, que ainda hoje se estuda. O Livro do Desassossego, por exemplo, só chegou aos leitores em 1982.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- BIOGRAFIA -->
+<section class="sec" id="biografia">
+  <div class="wrap">
+    <div class="eyebrow">Biografia · interativa</div>
+    <h2>Uma vida entre duas cidades</h2>
+    <p class="lead">Arrasta o cursor para viajar no tempo. A barra mostra onde Pessoa vivia em cada momento: Lisboa, Durban e Lisboa outra vez.</p>
+    <div class="card bio">
+      <div class="phases" id="phases" aria-hidden="true">
+        <span class="l1" style="width:16.7%">Lisboa</span><span class="d" style="width:18.75%">Durban</span><span class="l3" style="width:64.55%">Lisboa</span><i id="pmark"></i>
+      </div>
+      <input class="slider" id="bslider" type="range" min="0" value="0" step="1" aria-label="Momento da vida de Pessoa">
+      <div class="slabels"><span>1888</span><span>1935</span></div>
+      <div class="bio-out">
+        <div class="yearbox"><div class="y" id="by">1888</div><div class="meta" id="bmeta"></div></div>
+        <div aria-live="polite"><h3 id="bt"></h3><p id="bd"></p>
+          <div class="bio-nav"><button type="button" id="bprev">← Anterior</button><button type="button" id="bnext">Seguinte →</button></div></div>
+      </div>
+    </div>
+    <h4 class="sub">Seis factos para guardar</h4>
+    <div class="facts" id="facts"></div>
+  </div>
+</section>
+
+<!-- HETERÓNIMOS -->
+<section class="sec band" id="heteronimos">
+  <div class="wrap">
+    <div class="eyebrow">Heterónimos</div>
+    <h2>Um homem, muitas vozes</h2>
+    <p class="lead">Um pseudónimo é só outro nome. Um heterónimo é outro autor, com vida, ideias e estilo próprios. Escolhe uma voz.</p>
+    <div class="tabs" id="htabs" role="tablist" aria-label="Heterónimos"></div>
+    <div id="hpanel" role="tabpanel" aria-live="polite"></div>
+    <h4 class="sub">Lado a lado</h4>
+    <div class="cmp-wrap"><table id="cmp"></table></div>
+  </div>
+</section>
+
+<!-- POEMAS -->
+<section class="sec" id="poemas">
+  <div class="wrap">
+    <div class="eyebrow">Poemas e análises</div>
+    <h2>Ler devagar</h2>
+    <p class="lead">Seis textos centrais, um por cada tom da obra. Lê primeiro o poema na íntegra e só depois a análise.</p>
+    <details class="how"><summary>Como analisar um poema, em cinco passos</summary>
+      <ol><li>Lê em voz alta, pelo menos duas vezes.</li><li>Diz o tema numa frase.</li><li>Observa a forma: estrofes, número de sílabas dos versos, rima.</li><li>Procura recursos expressivos e pergunta o que cada um faz pelo sentido.</li><li>Liga o poema ao autor, à época e à voz que o escreve.</li></ol></details>
+    <div class="tabs" id="pfilters" aria-label="Filtrar poemas por autor"></div>
+    <div class="pgrid"><div class="plist" id="plist"></div><article class="card pdetail" id="pdetail" aria-live="polite"></article></div>
+  </div>
+</section>
+
+<!-- LINHA DE TEMPO -->
+<section class="sec band" id="linha-do-tempo">
+  <div class="wrap">
+    <div class="eyebrow">Linha de tempo</div>
+    <h2>1888 a 1985</h2>
+    <p class="lead">A vida, a obra, o nascimento dos heterónimos e o que acontecia em Portugal. Filtra por tipo de acontecimento.</p>
+    <div class="filters" id="tfilters"></div>
+    <ol class="tl" id="tl"></ol>
+  </div>
+</section>
+
+<!-- LISBOA -->
+<section class="sec" id="lisboa">
+  <div class="wrap">
+    <div class="eyebrow">Lisboa pessoana</div>
+    <h2>Percurso pelos lugares de Pessoa</h2>
+    <p class="lead">Pessoa quase não saiu de Lisboa depois de 1905. Em 1925 chegou a escrever, em inglês, um guia para quem visitasse a cidade, publicado só muito depois da sua morte. Toca numa paragem para a abrir.</p>
+    <ol class="route" id="route"></ol>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec band" id="quiz">
+  <div class="wrap">
+    <div class="eyebrow">Quiz</div>
+    <h2>Joga com Pessoa</h2>
+    <div class="tabs" id="qtabs" role="tablist" aria-label="Escolher quiz"></div>
+    <div class="card quiz" id="qbox" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- PESQUISA E GLOSSÁRIO -->
+<section class="sec" id="glossario">
+  <div class="wrap">
+    <div class="eyebrow">Pesquisa e glossário</div>
+    <h2>Palavras de Pessoa</h2>
+    <label class="nl" for="gsearch">Pesquisar em todo o site</label>
+    <input class="search" id="gsearch" type="search" placeholder="Por exemplo: tabacaria, sensacionismo, Durban" autocomplete="off">
+    <p class="fonte" id="gstatus" aria-live="polite"></p>
+    <ul class="res" id="gres"></ul>
+    <dl class="gl" id="gl"></dl>
+  </div>
+</section>
+</main>
+
+<svg class="faixa" aria-hidden="true"><rect width="100%" height="100%" fill="url(#az)"/></svg>
+<footer>
+  <div class="wrap">
+    <h3>Para ir mais longe</h3>
+    <ul>
+      <li><a href="https://arquivopessoa.net/" target="_blank" rel="noopener">Arquivo Pessoa</a>, com textos e documentos de e sobre Pessoa</li>
+      <li><a href="https://casafernandopessoa.pt/" target="_blank" rel="noopener">Casa Fernando Pessoa</a>, em Lisboa</li>
+      <li><a href="https://www.bnportugal.gov.pt/" target="_blank" rel="noopener">Biblioteca Nacional de Portugal</a>, onde está o espólio</li>
+    </ul>
+    <small id="origem"></small>
+    <small>Fernando Pessoa 2.0 é um trabalho escolar. Confirma datas e pormenores nas edições de Mensagem, Livro do Desassossego e nas obras completas de cada heterónimo antes de os citares.</small>
+  </div>
+</footer>
+
+<noscript><p class="wrap">Este site precisa de JavaScript para mostrar o conteúdo.</p></noscript>
+<script src="data/dados.js"></script>
+<script src="js/util/Constantes.js"></script>
+<script src="js/util/Dom.js"></script>
+<script src="js/util/Armazenamento.js"></script>
+<script src="js/servicos/ServicoDados.js"></script>
+<script src="js/componentes/Componente.js"></script>
+<script src="js/componentes/Tema.js"></script>
+<script src="js/componentes/ProgressoEletrico.js"></script>
+<script src="js/componentes/Biografia.js"></script>
+<script src="js/componentes/Heteronimos.js"></script>
+<script src="js/componentes/Poemas.js"></script>
+<script src="js/componentes/LinhaTempo.js"></script>
+<script src="js/componentes/PercursoLisboa.js"></script>
+<script src="js/componentes/Quiz.js"></script>
+<script src="js/componentes/Pesquisa.js"></script>
+<script src="js/Aplicacao.js"></script>
+<script src="js/main.js"></script>
+
+</body></html>

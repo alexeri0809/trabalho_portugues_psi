@@ -1,0 +1,24 @@
+/* Cores, tipos de letra e temas dia/noite. Tudo o resto usa estas variáveis. */
+/* Layout: faixas de azulejo separam secções largas; cabeçalho colado com um eléctrico que avança conforme se lê. */
+:root{
+  --f-display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-type:"Special Elite","Courier New",monospace;
+  --bg:#f3f5fb; --paper:#ffffff; --fg:#13204a; --muted:#47557a;
+  --azul:#1b3d9c; --azul-soft:#dce4f6; --on-azul:#ffffff;
+  --tram:#f1b21c; --tram-ink:#2a1e00; --line:#c5cfe6;
+  --caeiro:#2b7547; --reis:#8f3347; --campos:#b0501a; --soares:#4f5d7c; --pessoa:#1b3d9c;
+  --ok:#2b7547; --bad:#a3262e;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0b1226; --paper:#121a36; --fg:#e7ebf8; --muted:#a3aecb;
+  --azul:#86a3f5; --azul-soft:#1a2650; --on-azul:#0b1226;
+  --tram:#f4bd2f; --line:#29356a;
+  --caeiro:#6cc58a; --reis:#e58aa0; --campos:#f2a35c; --soares:#a8b4d2; --pessoa:#86a3f5;
+  --ok:#6cc58a; --bad:#f0838a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b1226; --paper:#121a36; --fg:#e7ebf8; --muted:#a3aecb;
+  --azul:#86a3f5; --azul-soft:#1a2650; --on-azul:#0b1226;
+  --tram:#f4bd2f; --line:#29356a;
+  --caeiro:#6cc58a; --reis:#e58aa0; --campos:#f2a35c; --soares:#a8b4d2; --pessoa:#86a3f5;
+  --ok:#6cc58a; --bad:#f0838a; color-scheme:dark}

@@ -1,0 +1,48 @@
+/* Cabeçalho, eléctrico, azulejos, herói e rodapé. */
+/* cabeçalho */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:16px;min-height:56px}
+.brand{font:700 1.15rem var(--f-display);text-decoration:none;color:var(--fg);white-space:nowrap}
+.brand b{background:var(--tram);color:var(--tram-ink);padding:1px 7px;border-radius:4px;margin-left:4px;font-family:var(--f-type);font-weight:400;font-size:.95rem}
+.top nav{flex:1;min-width:0;overflow-x:auto;scrollbar-width:thin;display:flex;gap:2px}
+.top nav a{white-space:nowrap;text-decoration:none;color:var(--fg);font-size:.92rem;padding:8px 10px;border-radius:6px}
+.top nav a:hover{background:var(--azul-soft)}
+.mode{border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 12px;font-size:.85rem;white-space:nowrap}
+.mode:hover{background:var(--azul-soft)}
+.rail{height:4px;background:var(--azul-soft);position:relative}
+.tram{position:absolute;top:-8px;left:calc(var(--p,0)*100%);width:26px;height:12px;margin-left:-13px;background:var(--tram);border-radius:3px 3px 1px 1px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.tram::before{content:"";position:absolute;left:3px;right:3px;top:2px;height:4px;background:var(--paper);opacity:.75;border-radius:1px}
+.tram::after{content:"";position:absolute;left:11px;top:-5px;width:1px;height:5px;background:var(--fg)}
+
+/* azulejo */
+.faixa{display:block;width:100%;height:56px;opacity:.55}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;opacity:.09;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-block:64px 56px}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:700;letter-spacing:-.02em}
+.hero h1 em{font-weight:500}
+.plate{display:inline-block;margin-top:1rem;background:var(--tram);color:var(--tram-ink);font:clamp(1.4rem,4vw,2.2rem)/1 var(--f-type);padding:.35em .6em;border-radius:6px;border:3px solid var(--tram-ink);box-shadow:4px 4px 0 var(--azul)}
+.hero .lead{margin-top:1.6rem;color:var(--fg)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.6rem}
+.btn{display:inline-block;border:2px solid var(--azul);background:var(--azul);color:var(--on-azul);padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:600;font-size:1rem}
+.btn.alt{background:transparent;color:var(--azul)}
+.btn:hover{filter:brightness(1.1)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{aspect-ratio:1;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;text-decoration:none;color:var(--fg);background:var(--paper);border:2px solid var(--azul);position:relative;border-radius:4px;overflow:hidden;min-width:0}
+.tile::before{content:"";position:absolute;inset:6px;border:1px solid var(--azul);opacity:.5;pointer-events:none}
+.tile svg{position:absolute;inset:0;width:100%;height:100%;opacity:.16}
+.tile b{position:relative;font:600 clamp(1.1rem,3.2vw,1.6rem)/1.05 var(--f-display)}
+.tile small{position:relative;font:12px var(--f-type);letter-spacing:.06em;color:var(--muted);margin-top:4px}
+.tile:hover{background:var(--azul-soft)}
+.tile[data-c=caeiro]{border-color:var(--caeiro)}.tile[data-c=reis]{border-color:var(--reis)}.tile[data-c=campos]{border-color:var(--campos)}
+.tile[data-c=caeiro] b{color:var(--caeiro)}.tile[data-c=reis] b{color:var(--reis)}.tile[data-c=campos] b{color:var(--campos)}
+.tile[data-c=pessoa] b{color:var(--azul)}
+
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border:1px solid var(--line);background:var(--paper);margin-top:-1px}
+.nums div{padding:18px 20px;border-right:1px solid var(--line)}
+.nums div:last-child{border-right:0}
+.nums b{display:block;font:600 2.2rem/1 var(--f-display);color:var(--azul);font-variant-numeric:tabular-nums}
+.nums span{font-size:.92rem;color:var(--muted)}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;margin-top:8px}
+.about h3{font-size:1.4rem;margin-bottom:.5rem}
+.about p{color:var(--muted)}
